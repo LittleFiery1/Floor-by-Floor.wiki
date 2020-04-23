@@ -1,2 +1,5 @@
 # 23 April, 2020
 So originally, I thought I could create a sort of sequel to the multiplayer map I made recently (seen [here](https://github.com/LittleFiery1/Maintenance-Shaft) ) where a player would climb up a series of layouts similar to the layouts available in "Maintenance Shaft" (though expanded upon in comparison). Even so, I've decided this would be too derivative. I would like to still hold onto the idea of climbing a tower, and each floor will probably take a small amount of inspiration from the Maintenance Shaft layouts. I also want a surreal element, perhaps achieved through "misplaced" used of the skybox texture or through what the player sees out the window. For now, I'm going to consider how each floor will look.
+
+# 23 April, 2020 (later)
+The top-down maps of the stage are complete, and can be found [here](https://github.com/LittleFiery1/Floor-by-Floor/wiki/2d-Top-Down-maps), along with more information.
