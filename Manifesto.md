@@ -1,2 +1,2 @@
 # Manifesto
-## To create a single player Quake map where the player climbs a building that is claustrophobic and increasingly strange.
+## To create a single player Quake map where the player climbs a building that is claustrophobic and strange. Players will begin in a wasteland, break into the basement, climb up the office building, discover something horrible on the third floor, and on the fourth will find that they are back on the ground, where they started. They have not ascended anywhere.
