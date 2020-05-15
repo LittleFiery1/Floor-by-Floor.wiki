@@ -22,3 +22,24 @@ I tried setting them to trigger when the doors go down, but then the knights wou
 
 Given all of this, the two changes I'm going to make is A) bring the walls much closer to the player, and B) scatter enemies all over the place instead of placing them outside the wall. That will make a much better stage, as instead of facing a swarm the challenge will be to reach the exit without getting killed.
 [Here's](https://youtu.be/Un5GyPfFbWw) a recording of the stage in it's current state.
+
+# May 14, 2020
+Okay, so first off, turns out there are some instances when you want doors touching. Like if you have one door made of two door entities that split apart, you would want them touching so they would activate at the same time.
+
+As for the map, I've given it textures and lighting. Possibly "alpha" textures and lighting, as if I continue this map a lot of it is subject to change. One huge mistep I made was not focusing on the setting. The office area is the prime example of this:
+![alt-text](https://github.com/LittleFiery1/Floor-by-Floor/blob/master/SP_Textured_03.png)
+
+Notice how it doesn't really look like an office. Sure, that's not exactly a thing in the original Quake, but even so, I could have created PC's with some of the computer-y textures, or at least selected not-so-medieval textures. At the time I thought going with stone and old wood would match what I'd picked for the sewers, forgetting that sewers were often made of stone and concrete anyway. I also did not consider the implication of using the futuristic sliding door in this setting either, as that just clashes with the rest of it:
+![alt-text](https://github.com/LittleFiery1/Floor-by-Floor/blob/master/SP_Textured_02.png)
+
+It's back there in the dark, see it?
+
+As for the lighting, I'm mixed on how it is. On one hand, a lot of the areas are lit without any visible light sources. I preferred placing the light entity in the center of corridors, where torches wouldn't really look proper to sit. Also, the sunlight on the exterior doesn't cast many shadows on the hilly terrain. Perhaps I could have increased the angle.
+
+On the other hand, a spontaneous decision that I really liked was having the ceiling in a lot of these rooms be impossible to see, obscured by the dark. That, I feel, fits into the theme of the stage, where the player is tasked with ascending despite not really being able to see the top. Also, I like certain areas being obscured by darkness (though I tried to keep enemies as visible as possible on the given path). I probably didn't hit that right balance, but it's a start.
+
+Overall, despite my complaints, I'm kinda proud of what I've made in this time limit. As I said, I'm considering moving forward with this during summer, but there are other things I'd like to do.
+
+[Here's](https://github.com/LittleFiery1/Floor-by-Floor/wiki/Textured-Map) the rest of the screenshots for the textured areas.
+
+And [here's](https://youtu.be/4jJYKzoNr0E) a link to the Youtube video if you want a more off-the-cuff version of this.
