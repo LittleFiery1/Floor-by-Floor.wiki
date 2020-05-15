@@ -1,1 +1,1 @@
-This map (currently known as Floor-by-Floor) will essentially be a map where the player makes their way up a tower. 
+Floor-by-Floor is a single player Quake stage where players scale a dangerous industrial building where the competition is fierce.
