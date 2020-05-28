@@ -43,3 +43,10 @@ Overall, despite my complaints, I'm kinda proud of what I've made in this time l
 [Here's](https://github.com/LittleFiery1/Floor-by-Floor/wiki/Textured-Map) the rest of the screenshots for the textured areas.
 
 And [here's](https://youtu.be/4jJYKzoNr0E) a link to the Youtube video if you want a more off-the-cuff version of this.
+
+# 28 May, 2020
+I've decided to keep this up for a bit over summer. Although updates will certainly be less frequent. Also, videos won't be happening again unless major changes occur all at once. They take forever to upload I swear. Same goes for a fully VIS'd stage. I don't know if larger stages typically take this long or if it's because of how the landscape is set up. 
+
+The recent push is mainly changing the lighting to be more diagetic. I went for more modern lighting for most of it, fluorescent lights and whatnot. I also messed around with the lighting; it turned out I'd mislabeled the parameter that would get lighting working properly. So now there are shadows across the landscape. They look a little splotchy on the outside, so I may look into ways to alleviate that. Smooth lighting doesn't help all that much, but ericw's compiler may have some tricks I don't know about.
+
+Good night then :)
