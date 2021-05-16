@@ -52,3 +52,6 @@ I've decided to keep this up for a bit over summer. Although updates will certai
 The recent push is mainly changing the lighting to be more diagetic. I went for more modern lighting for most of it, fluorescent lights and whatnot. I also messed around with the lighting; it turned out I'd mislabeled the parameter that would get lighting working properly. So now there are shadows across the landscape. They look a little splotchy on the outside, so I may look into ways to alleviate that. Smooth lighting doesn't help all that much, but ericw's compiler may have some tricks I don't know about.
 
 Good night then :)
+
+# 15 May, 2021
+So I was looking for Trenchbroom on my PC and in the process realized I hadn't left a final update for this. To put it short, I fell off the project over the course of last summer. The hiatus was made much longer by the upcoming senior year of college. All I'm here to say is that this project is basically discontinued. But I hope that if someone for some reason find this, they enjoy the map :)
