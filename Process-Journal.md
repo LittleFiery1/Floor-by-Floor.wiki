@@ -7,6 +7,7 @@ The top-down maps of the stage are complete, and can be found [here](https://git
 # 30 April, 2020
 Had a lot of issues of the greybox, and it was down to one thing; it was too damn big. This created two issues; the game design problem where it would take forever to both furnish and play through; and the technical issue, where I discovered that if the player walks too far in a certain direction, the camera wraps back to the other side, though the collider is apparently unaffected. There was a simple fix for it, that being Trenchbroom's scaling tool. I shrunk it by about half, and surprisingly nothing has broken. That I've seen. Also, I had to break away from my top-down map in the case of the office, as seen here:
 ![alt-text](https://github.com/LittleFiery1/Floor-by-Floor/blob/master/SP_Greybox_04.png)
+
 The rest of the images featuring how the greybox looks can be found [here](https://github.com/LittleFiery1/Floor-by-Floor/wiki/Greybox-Progress).
 Plus, a video that goes a little more into how the stage works can be found [here](https://youtu.be/0oBZZwZ4F4o).
 
