@@ -55,3 +55,7 @@ Good night then :)
 
 # 15 May, 2021
 So I was looking for Trenchbroom on my PC and in the process realized I hadn't left a final update for this. To put it short, I fell off the project over the course of last summer. The hiatus was made much longer by the upcoming senior year of college. All I'm here to say is that this project is basically discontinued. But I hope that if someone for some reason find this, they enjoy the map :)
+
+# 22 July, 2021
+Well this is embarrassing. I was going through some of the files here, and I discovered that the level in the repository was missing some of the details of the level saved elsewhere on my hard drive. I just pushed that version right now, so it should be up to date.
+[Here's](https://github.com/LittleFiery1/Floor-by-Floor/wiki/Details) screenshots capturing details added, some of which you may or may not have already seen.
